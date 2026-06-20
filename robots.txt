@@ -1,0 +1,6 @@
+# Robots.txt de Vidraçaria Bragança - SEO
+User-agent: *
+Allow: /
+
+# Caminho absoluto para o Sitemap do site
+Sitemap: https://www.vidracariabraganca.com.br/sitemap.xml
